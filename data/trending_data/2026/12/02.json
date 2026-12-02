@@ -1,0 +1,146 @@
+[
+  {
+    "rank": 1,
+    "name": "elementalsouls/Claude-BugHunter",
+    "description": "",
+    "language": "Python",
+    "stars": "32,878",
+    "forks": "3,293",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  {
+    "rank": 2,
+    "name": "obra/superpowers",
+    "description": "",
+    "language": "Shell",
+    "stars": "331,263",
+    "forks": "29,642",
+    "link": "https://github.com/obra/superpowers"
+  },
+  {
+    "rank": 3,
+    "name": "HKUDS/CLI-Anything",
+    "description": "",
+    "language": "Python",
+    "stars": "69,849",
+    "forks": "6,554",
+    "link": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+    "rank": 4,
+    "name": "jingyaogong/minimind",
+    "description": "",
+    "language": "Python",
+    "stars": "74,737",
+    "forks": "9,910",
+    "link": "https://github.com/jingyaogong/minimind"
+  },
+  {
+    "rank": 5,
+    "name": "cursor/plugins",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "21,029",
+    "forks": "2,502",
+    "link": "https://github.com/cursor/plugins"
+  },
+  {
+    "rank": 6,
+    "name": "firecrawl/firecrawl",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "215,172",
+    "forks": "11,471",
+    "link": "https://github.com/firecrawl/firecrawl"
+  },
+  {
+    "rank": 7,
+    "name": "nginx/nginx",
+    "description": "",
+    "language": "C",
+    "stars": "34,240",
+    "forks": "8,691",
+    "link": "https://github.com/nginx/nginx"
+  },
+  {
+    "rank": 8,
+    "name": "openvinotoolkit/openvino",
+    "description": "",
+    "language": "C++",
+    "stars": "13,580",
+    "forks": "4,038",
+    "link": "https://github.com/openvinotoolkit/openvino"
+  },
+  {
+    "rank": 9,
+    "name": "cathrynlavery/diagram-design",
+    "description": "",
+    "language": "HTML",
+    "stars": "77,745",
+    "forks": "5,422",
+    "link": "https://github.com/cathrynlavery/diagram-design"
+  },
+  {
+    "rank": 10,
+    "name": "mvanhorn/last30days-skill",
+    "description": "",
+    "language": "Python",
+    "stars": "79,441",
+    "forks": "7,234",
+    "link": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "rank": 11,
+    "name": "google-labs-code/stitch-skills",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "15,619",
+    "forks": "1,855",
+    "link": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "rank": 12,
+    "name": "mjmirza/app-store-compliance",
+    "description": "",
+    "language": "Shell",
+    "stars": "10,515",
+    "forks": "875",
+    "link": "https://github.com/mjmirza/app-store-compliance"
+  },
+  {
+    "rank": 13,
+    "name": "Tracer-Cloud/opensre",
+    "description": "",
+    "language": "Python",
+    "stars": "17,534",
+    "forks": "2,391",
+    "link": "https://github.com/Tracer-Cloud/opensre"
+  },
+  {
+    "rank": 14,
+    "name": "toeverything/AFFiNE",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "81,648",
+    "forks": "6,128",
+    "link": "https://github.com/toeverything/AFFiNE"
+  },
+  {
+    "rank": 15,
+    "name": "XiaoYouChR/Ghost-Downloader-3",
+    "description": "",
+    "language": "Python",
+    "stars": "23,390",
+    "forks": "1,648",
+    "link": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+  },
+  {
+    "rank": 16,
+    "name": "zhouxiaoka/autoclip",
+    "description": "",
+    "language": "Python",
+    "stars": "20,874",
+    "forks": "2,925",
+    "link": "https://github.com/zhouxiaoka/autoclip"
+  }
+]
