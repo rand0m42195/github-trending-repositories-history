@@ -1,0 +1,101 @@
+[
+  {
+    "rank": 1,
+    "name": "mattpocock/skills",
+    "description": "",
+    "language": "Shell",
+    "stars": "339,697",
+    "forks": "28,728",
+    "link": "https://github.com/mattpocock/skills"
+  },
+  {
+    "rank": 2,
+    "name": "bitcoin/bitcoin",
+    "description": "",
+    "language": "C++",
+    "stars": "91,085",
+    "forks": "39,543",
+    "link": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "rank": 3,
+    "name": "thesysdev/openui",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "17,355",
+    "forks": "1,208",
+    "link": "https://github.com/thesysdev/openui"
+  },
+  {
+    "rank": 4,
+    "name": "andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "stars": "20,490",
+    "forks": "2,963",
+    "link": "https://github.com/andrewyng/openworker"
+  },
+  {
+    "rank": 5,
+    "name": "Universidade-Livre/ciencia-da-computacao",
+    "description": "",
+    "language": "",
+    "stars": "21,343",
+    "forks": "1,747",
+    "link": "https://github.com/Universidade-Livre/ciencia-da-computacao"
+  },
+  {
+    "rank": 6,
+    "name": "ravindu644/Droidspaces-OSS",
+    "description": "",
+    "language": "Kotlin",
+    "stars": "3,147",
+    "forks": "369",
+    "link": "https://github.com/ravindu644/Droidspaces-OSS"
+  },
+  {
+    "rank": 7,
+    "name": "BitterSecurity/Decepticon",
+    "description": "",
+    "language": "Python",
+    "stars": "7,269",
+    "forks": "1,465",
+    "link": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "rank": 8,
+    "name": "Infisical/infisical",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "31,452",
+    "forks": "2,581",
+    "link": "https://github.com/Infisical/infisical"
+  },
+  {
+    "rank": 9,
+    "name": "cursor/plugins",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "21,701",
+    "forks": "2,640",
+    "link": "https://github.com/cursor/plugins"
+  },
+  {
+    "rank": 10,
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "60,669",
+    "forks": "4,920",
+    "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "rank": 11,
+    "name": "TauricResearch/TradingAgents",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "125,237",
+    "forks": "23,940",
+    "link": "https://github.com/TauricResearch/TradingAgents"
+  }
+]
