@@ -1,0 +1,128 @@
+[
+  {
+    "rank": 1,
+    "name": "Infisical/infisical",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "32,061",
+    "forks": "2,728",
+    "link": "https://github.com/Infisical/infisical"
+  },
+  {
+    "rank": 2,
+    "name": "jundot/omlx",
+    "description": "",
+    "language": "Python",
+    "stars": "24,526",
+    "forks": "2,359",
+    "link": "https://github.com/jundot/omlx"
+  },
+  {
+    "rank": 3,
+    "name": "unslothai/unsloth",
+    "description": "",
+    "language": "Python",
+    "stars": "81,289",
+    "forks": "7,680",
+    "link": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "rank": 4,
+    "name": "mattpocock/skills",
+    "description": "",
+    "language": "Shell",
+    "stars": "340,611",
+    "forks": "28,904",
+    "link": "https://github.com/mattpocock/skills"
+  },
+  {
+    "rank": 5,
+    "name": "bitcoin/bitcoin",
+    "description": "",
+    "language": "C++",
+    "stars": "91,339",
+    "forks": "39,665",
+    "link": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "rank": 6,
+    "name": "Niko1221/Strata",
+    "description": "",
+    "language": "C++",
+    "stars": "52,158",
+    "forks": "6,045",
+    "link": "https://github.com/Niko1221/Strata"
+  },
+  {
+    "rank": 7,
+    "name": "ggml-org/llama.cpp",
+    "description": "",
+    "language": "C++",
+    "stars": "137,694",
+    "forks": "26,684",
+    "link": "https://github.com/ggml-org/llama.cpp"
+  },
+  {
+    "rank": 8,
+    "name": "cursor/plugins",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "21,941",
+    "forks": "2,763",
+    "link": "https://github.com/cursor/plugins"
+  },
+  {
+    "rank": 9,
+    "name": "thesysdev/openui",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "18,380",
+    "forks": "1,346",
+    "link": "https://github.com/thesysdev/openui"
+  },
+  {
+    "rank": 10,
+    "name": "Alishahryar1/free-claude-code",
+    "description": "",
+    "language": "Python",
+    "stars": "77,403",
+    "forks": "12,101",
+    "link": "https://github.com/Alishahryar1/free-claude-code"
+  },
+  {
+    "rank": 11,
+    "name": "figma/mcp-server-guide",
+    "description": "",
+    "language": "Python",
+    "stars": "2,425",
+    "forks": "308",
+    "link": "https://github.com/figma/mcp-server-guide"
+  },
+  {
+    "rank": 12,
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "61,049",
+    "forks": "5,048",
+    "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "rank": 13,
+    "name": "VoltAgent/awesome-design-md",
+    "description": "",
+    "language": "",
+    "stars": "134,995",
+    "forks": "14,841",
+    "link": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  {
+    "rank": 14,
+    "name": "ArnasDon/wacrm",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "3,304",
+    "forks": "7,362",
+    "link": "https://github.com/ArnasDon/wacrm"
+  }
+]
