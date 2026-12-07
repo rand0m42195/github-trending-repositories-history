@@ -1,0 +1,110 @@
+[
+  {
+    "rank": 1,
+    "name": "Niko1221/Strata",
+    "description": "",
+    "language": "C++",
+    "stars": "54,469",
+    "forks": "6,277",
+    "link": "https://github.com/Niko1221/Strata"
+  },
+  {
+    "rank": 2,
+    "name": "bitcoin/bitcoin",
+    "description": "",
+    "language": "C++",
+    "stars": "91,797",
+    "forks": "39,737",
+    "link": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "rank": 3,
+    "name": "andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "stars": "21,527",
+    "forks": "3,166",
+    "link": "https://github.com/andrewyng/openworker"
+  },
+  {
+    "rank": 4,
+    "name": "jundot/omlx",
+    "description": "",
+    "language": "Python",
+    "stars": "24,814",
+    "forks": "2,449",
+    "link": "https://github.com/jundot/omlx"
+  },
+  {
+    "rank": 5,
+    "name": "jesdga95/basalt",
+    "description": "",
+    "language": "C++",
+    "stars": "3,542",
+    "forks": "652",
+    "link": "https://github.com/jesdga95/basalt"
+  },
+  {
+    "rank": 6,
+    "name": "Infisical/infisical",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "32,683",
+    "forks": "2,822",
+    "link": "https://github.com/Infisical/infisical"
+  },
+  {
+    "rank": 7,
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "61,430",
+    "forks": "5,116",
+    "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "rank": 8,
+    "name": "RinDig/icm-architect",
+    "description": "",
+    "language": "Python",
+    "stars": "7,533",
+    "forks": "670",
+    "link": "https://github.com/RinDig/icm-architect"
+  },
+  {
+    "rank": 9,
+    "name": "unslothai/unsloth",
+    "description": "",
+    "language": "Python",
+    "stars": "81,757",
+    "forks": "7,754",
+    "link": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "rank": 10,
+    "name": "thesysdev/openui",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "19,549",
+    "forks": "1,465",
+    "link": "https://github.com/thesysdev/openui"
+  },
+  {
+    "rank": 11,
+    "name": "ArnasDon/wacrm",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "3,647",
+    "forks": "7,496",
+    "link": "https://github.com/ArnasDon/wacrm"
+  },
+  {
+    "rank": 12,
+    "name": "BitterSecurity/Decepticon",
+    "description": "",
+    "language": "Python",
+    "stars": "7,960",
+    "forks": "1,596",
+    "link": "https://github.com/BitterSecurity/Decepticon"
+  }
+]
