@@ -1,0 +1,146 @@
+[
+  {
+    "rank": 1,
+    "name": "RinDig/icm-architect",
+    "description": "",
+    "language": "Python",
+    "stars": "9,392",
+    "forks": "880",
+    "link": "https://github.com/RinDig/icm-architect"
+  },
+  {
+    "rank": 2,
+    "name": "Niko1221/Strata",
+    "description": "",
+    "language": "C++",
+    "stars": "56,953",
+    "forks": "6,596",
+    "link": "https://github.com/Niko1221/Strata"
+  },
+  {
+    "rank": 3,
+    "name": "bitcoin/bitcoin",
+    "description": "",
+    "language": "C++",
+    "stars": "92,155",
+    "forks": "39,888",
+    "link": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "rank": 4,
+    "name": "thesysdev/openui",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "21,027",
+    "forks": "1,647",
+    "link": "https://github.com/thesysdev/openui"
+  },
+  {
+    "rank": 5,
+    "name": "Infisical/infisical",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "33,232",
+    "forks": "2,946",
+    "link": "https://github.com/Infisical/infisical"
+  },
+  {
+    "rank": 6,
+    "name": "jesdga95/basalt",
+    "description": "",
+    "language": "C++",
+    "stars": "4,276",
+    "forks": "822",
+    "link": "https://github.com/jesdga95/basalt"
+  },
+  {
+    "rank": 7,
+    "name": "magnitudedev/magnitude",
+    "description": "",
+    "language": "Rust",
+    "stars": "12,234",
+    "forks": "1,007",
+    "link": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "rank": 8,
+    "name": "unslothai/unsloth",
+    "description": "",
+    "language": "Python",
+    "stars": "82,290",
+    "forks": "7,909",
+    "link": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "rank": 9,
+    "name": "jundot/omlx",
+    "description": "",
+    "language": "Python",
+    "stars": "25,078",
+    "forks": "2,581",
+    "link": "https://github.com/jundot/omlx"
+  },
+  {
+    "rank": 10,
+    "name": "lukasz-madon/awesome-remote-job",
+    "description": "",
+    "language": "",
+    "stars": "54,814",
+    "forks": "5,318",
+    "link": "https://github.com/lukasz-madon/awesome-remote-job"
+  },
+  {
+    "rank": 11,
+    "name": "flectar/mail",
+    "description": "",
+    "language": "Rust",
+    "stars": "3,346",
+    "forks": "298",
+    "link": "https://github.com/flectar/mail"
+  },
+  {
+    "rank": 12,
+    "name": "jackwener/OpenCLI",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "32,464",
+    "forks": "3,241",
+    "link": "https://github.com/jackwener/OpenCLI"
+  },
+  {
+    "rank": 13,
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "61,922",
+    "forks": "5,233",
+    "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "rank": 14,
+    "name": "avelino/awesome-go",
+    "description": "",
+    "language": "Go",
+    "stars": "198,350",
+    "forks": "13,904",
+    "link": "https://github.com/avelino/awesome-go"
+  },
+  {
+    "rank": 15,
+    "name": "tt-a1i/archify",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "105,943",
+    "forks": "7,323",
+    "link": "https://github.com/tt-a1i/archify"
+  },
+  {
+    "rank": 16,
+    "name": "BitterSecurity/Decepticon",
+    "description": "",
+    "language": "Python",
+    "stars": "8,800",
+    "forks": "1,773",
+    "link": "https://github.com/BitterSecurity/Decepticon"
+  }
+]
