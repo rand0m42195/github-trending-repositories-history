@@ -1,0 +1,191 @@
+[
+  {
+    "rank": 1,
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "62,450",
+    "forks": "5,270",
+    "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "rank": 2,
+    "name": "helm/helm",
+    "description": "",
+    "language": "Go",
+    "stars": "30,795",
+    "forks": "7,994",
+    "link": "https://github.com/helm/helm"
+  },
+  {
+    "rank": 3,
+    "name": "RinDig/icm-architect",
+    "description": "",
+    "language": "Python",
+    "stars": "10,270",
+    "forks": "983",
+    "link": "https://github.com/RinDig/icm-architect"
+  },
+  {
+    "rank": 4,
+    "name": "ruvnet/ruflo",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "83,553",
+    "forks": "9,872",
+    "link": "https://github.com/ruvnet/ruflo"
+  },
+  {
+    "rank": 5,
+    "name": "prettier/prettier",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "52,777",
+    "forks": "5,122",
+    "link": "https://github.com/prettier/prettier"
+  },
+  {
+    "rank": 6,
+    "name": "fluxcd/flux2",
+    "description": "",
+    "language": "Go",
+    "stars": "8,766",
+    "forks": "868",
+    "link": "https://github.com/fluxcd/flux2"
+  },
+  {
+    "rank": 7,
+    "name": "rohitg00/ai-engineering-from-scratch",
+    "description": "",
+    "language": "Python",
+    "stars": "82,626",
+    "forks": "14,916",
+    "link": "https://github.com/rohitg00/ai-engineering-from-scratch"
+  },
+  {
+    "rank": 8,
+    "name": "thesysdev/openui",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "21,802",
+    "forks": "1,707",
+    "link": "https://github.com/thesysdev/openui"
+  },
+  {
+    "rank": 9,
+    "name": "elastic/elasticsearch",
+    "description": "",
+    "language": "Java",
+    "stars": "79,167",
+    "forks": "26,181",
+    "link": "https://github.com/elastic/elasticsearch"
+  },
+  {
+    "rank": 10,
+    "name": "nodejs/node",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "123,788",
+    "forks": "38,000",
+    "link": "https://github.com/nodejs/node"
+  },
+  {
+    "rank": 11,
+    "name": "magnitudedev/magnitude",
+    "description": "",
+    "language": "Rust",
+    "stars": "13,736",
+    "forks": "1,158",
+    "link": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "rank": 12,
+    "name": "BitterSecurity/Decepticon",
+    "description": "",
+    "language": "Python",
+    "stars": "9,391",
+    "forks": "1,849",
+    "link": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "rank": 13,
+    "name": "unslothai/unsloth",
+    "description": "",
+    "language": "Python",
+    "stars": "82,638",
+    "forks": "7,952",
+    "link": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "rank": 14,
+    "name": "rancher/rancher",
+    "description": "",
+    "language": "Go",
+    "stars": "26,272",
+    "forks": "3,277",
+    "link": "https://github.com/rancher/rancher"
+  },
+  {
+    "rank": 15,
+    "name": "goharbor/harbor",
+    "description": "",
+    "language": "Go",
+    "stars": "30,123",
+    "forks": "5,509",
+    "link": "https://github.com/goharbor/harbor"
+  },
+  {
+    "rank": 16,
+    "name": "zeux/meshoptimizer",
+    "description": "",
+    "language": "C++",
+    "stars": "9,378",
+    "forks": "828",
+    "link": "https://github.com/zeux/meshoptimizer"
+  },
+  {
+    "rank": 17,
+    "name": "jesdga95/basalt",
+    "description": "",
+    "language": "C++",
+    "stars": "4,772",
+    "forks": "941",
+    "link": "https://github.com/jesdga95/basalt"
+  },
+  {
+    "rank": 18,
+    "name": "prometheus/prometheus",
+    "description": "",
+    "language": "Go",
+    "stars": "68,476",
+    "forks": "11,158",
+    "link": "https://github.com/prometheus/prometheus"
+  },
+  {
+    "rank": 19,
+    "name": "grafana/loki",
+    "description": "",
+    "language": "Go",
+    "stars": "29,593",
+    "forks": "4,270",
+    "link": "https://github.com/grafana/loki"
+  },
+  {
+    "rank": 20,
+    "name": "jackwener/OpenCLI",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "32,937",
+    "forks": "3,305",
+    "link": "https://github.com/jackwener/OpenCLI"
+  },
+  {
+    "rank": 21,
+    "name": "andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "stars": "22,330",
+    "forks": "3,300",
+    "link": "https://github.com/andrewyng/openworker"
+  }
+]
