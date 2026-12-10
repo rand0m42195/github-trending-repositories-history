@@ -1,0 +1,110 @@
+[
+  {
+    "rank": 1,
+    "name": "langbot-app/LangBot",
+    "description": "",
+    "language": "Python",
+    "stars": "21,098",
+    "forks": "1,984",
+    "link": "https://github.com/langbot-app/LangBot"
+  },
+  {
+    "rank": 2,
+    "name": "magnitudedev/magnitude",
+    "description": "",
+    "language": "Rust",
+    "stars": "15,690",
+    "forks": "1,297",
+    "link": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "rank": 3,
+    "name": "mksglu/context-mode",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "35,638",
+    "forks": "2,448",
+    "link": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "rank": 4,
+    "name": "forcedotcom/sf-skills",
+    "description": "",
+    "language": "Python",
+    "stars": "1,231",
+    "forks": "422",
+    "link": "https://github.com/forcedotcom/sf-skills"
+  },
+  {
+    "rank": 5,
+    "name": "NousResearch/hermes-agent",
+    "description": "",
+    "language": "Python",
+    "stars": "269,857",
+    "forks": "61,621",
+    "link": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "rank": 6,
+    "name": "hindsightai/hindsight",
+    "description": "",
+    "language": "Python",
+    "stars": "69,011",
+    "forks": "8,296",
+    "link": "https://github.com/hindsightai/hindsight"
+  },
+  {
+    "rank": 7,
+    "name": "XiaomingX/ai-money-maker-handbook",
+    "description": "",
+    "language": "CSS",
+    "stars": "10,484",
+    "forks": "955",
+    "link": "https://github.com/XiaomingX/ai-money-maker-handbook"
+  },
+  {
+    "rank": 8,
+    "name": "zed-industries/gpui",
+    "description": "",
+    "language": "Rust",
+    "stars": "3,987",
+    "forks": "95",
+    "link": "https://github.com/zed-industries/gpui"
+  },
+  {
+    "rank": 9,
+    "name": "koala73/worldmonitor",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "91,968",
+    "forks": "14,409",
+    "link": "https://github.com/koala73/worldmonitor"
+  },
+  {
+    "rank": 10,
+    "name": "MiniMax-AI/minimax-code",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "2,788",
+    "forks": "349",
+    "link": "https://github.com/MiniMax-AI/minimax-code"
+  },
+  {
+    "rank": 11,
+    "name": "elastic/elasticsearch",
+    "description": "",
+    "language": "Java",
+    "stars": "79,334",
+    "forks": "26,191",
+    "link": "https://github.com/elastic/elasticsearch"
+  },
+  {
+    "rank": 12,
+    "name": "PurpleDoubleD/locally-uncensored",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "6,814",
+    "forks": "985",
+    "link": "https://github.com/PurpleDoubleD/locally-uncensored"
+  }
+]
