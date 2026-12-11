@@ -1,0 +1,137 @@
+[
+  {
+    "rank": 1,
+    "name": "mksglu/context-mode",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "36,153",
+    "forks": "2,462",
+    "link": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "rank": 2,
+    "name": "cloudflare/security-audit-skill",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "84,448",
+    "forks": "5,794",
+    "link": "https://github.com/cloudflare/security-audit-skill"
+  },
+  {
+    "rank": 3,
+    "name": "langbot-app/LangBot",
+    "description": "",
+    "language": "Python",
+    "stars": "22,618",
+    "forks": "2,149",
+    "link": "https://github.com/langbot-app/LangBot"
+  },
+  {
+    "rank": 4,
+    "name": "koala73/worldmonitor",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "92,642",
+    "forks": "14,518",
+    "link": "https://github.com/koala73/worldmonitor"
+  },
+  {
+    "rank": 5,
+    "name": "KKKKhazix/khazix-skills",
+    "description": "",
+    "language": "Python",
+    "stars": "23,331",
+    "forks": "2,444",
+    "link": "https://github.com/KKKKhazix/khazix-skills"
+  },
+  {
+    "rank": 6,
+    "name": "hindsightai/hindsight",
+    "description": "",
+    "language": "Python",
+    "stars": "70,249",
+    "forks": "8,563",
+    "link": "https://github.com/hindsightai/hindsight"
+  },
+  {
+    "rank": 7,
+    "name": "forcedotcom/sf-skills",
+    "description": "",
+    "language": "Python",
+    "stars": "1,441",
+    "forks": "496",
+    "link": "https://github.com/forcedotcom/sf-skills"
+  },
+  {
+    "rank": 8,
+    "name": "MiniMax-AI/minimax-code",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "3,204",
+    "forks": "440",
+    "link": "https://github.com/MiniMax-AI/minimax-code"
+  },
+  {
+    "rank": 9,
+    "name": "MervinPraison/PraisonAI",
+    "description": "",
+    "language": "Python",
+    "stars": "9,935",
+    "forks": "1,694",
+    "link": "https://github.com/MervinPraison/PraisonAI"
+  },
+  {
+    "rank": 10,
+    "name": "DietrichGebert/ponytail",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "208,858",
+    "forks": "12,137",
+    "link": "https://github.com/DietrichGebert/ponytail"
+  },
+  {
+    "rank": 11,
+    "name": "weave-os/router",
+    "description": "",
+    "language": "Go",
+    "stars": "5,856",
+    "forks": "298",
+    "link": "https://github.com/weave-os/router"
+  },
+  {
+    "rank": 12,
+    "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "description": "",
+    "language": "Lua",
+    "stars": "2,033",
+    "forks": "566",
+    "link": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+  },
+  {
+    "rank": 13,
+    "name": "XiaomingX/ai-money-maker-handbook",
+    "description": "",
+    "language": "CSS",
+    "stars": "11,806",
+    "forks": "1,085",
+    "link": "https://github.com/XiaomingX/ai-money-maker-handbook"
+  },
+  {
+    "rank": 14,
+    "name": "zed-industries/gpui",
+    "description": "",
+    "language": "Rust",
+    "stars": "5,073",
+    "forks": "197",
+    "link": "https://github.com/zed-industries/gpui"
+  },
+  {
+    "rank": 15,
+    "name": "xtool-org/xtool",
+    "description": "",
+    "language": "Swift",
+    "stars": "17,193",
+    "forks": "1,127",
+    "link": "https://github.com/xtool-org/xtool"
+  }
+]
