@@ -1,0 +1,110 @@
+[
+  {
+    "rank": 1,
+    "name": "mksglu/context-mode",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "38,308",
+    "forks": "2,743",
+    "link": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "rank": 2,
+    "name": "zed-industries/gpui",
+    "description": "",
+    "language": "Rust",
+    "stars": "6,226",
+    "forks": "545",
+    "link": "https://github.com/zed-industries/gpui"
+  },
+  {
+    "rank": 3,
+    "name": "langbot-app/LangBot",
+    "description": "",
+    "language": "Python",
+    "stars": "24,244",
+    "forks": "2,534",
+    "link": "https://github.com/langbot-app/LangBot"
+  },
+  {
+    "rank": 4,
+    "name": "BaaRai/ARTEX",
+    "description": "",
+    "language": "Go",
+    "stars": "39,683",
+    "forks": "14,476",
+    "link": "https://github.com/BaaRai/ARTEX"
+  },
+  {
+    "rank": 5,
+    "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "description": "",
+    "language": "Lua",
+    "stars": "2,239",
+    "forks": "875",
+    "link": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+  },
+  {
+    "rank": 6,
+    "name": "cloudflare/security-audit-skill",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "86,558",
+    "forks": "6,243",
+    "link": "https://github.com/cloudflare/security-audit-skill"
+  },
+  {
+    "rank": 7,
+    "name": "koala73/worldmonitor",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "93,754",
+    "forks": "14,829",
+    "link": "https://github.com/koala73/worldmonitor"
+  },
+  {
+    "rank": 8,
+    "name": "CopilotKit/OpenBot",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "15,655",
+    "forks": "2,236",
+    "link": "https://github.com/CopilotKit/OpenBot"
+  },
+  {
+    "rank": 9,
+    "name": "NousResearch/hermes-agent",
+    "description": "",
+    "language": "Python",
+    "stars": "271,333",
+    "forks": "62,215",
+    "link": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "rank": 10,
+    "name": "DietrichGebert/ponytail",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "211,100",
+    "forks": "12,607",
+    "link": "https://github.com/DietrichGebert/ponytail"
+  },
+  {
+    "rank": 11,
+    "name": "weave-os/router",
+    "description": "",
+    "language": "Go",
+    "stars": "6,411",
+    "forks": "475",
+    "link": "https://github.com/weave-os/router"
+  },
+  {
+    "rank": 12,
+    "name": "twobirdsfly/Hentai-Park",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "10,450",
+    "forks": "1,303",
+    "link": "https://github.com/twobirdsfly/Hentai-Park"
+  }
+]
