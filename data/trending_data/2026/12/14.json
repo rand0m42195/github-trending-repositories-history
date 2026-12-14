@@ -1,0 +1,119 @@
+[
+  {
+    "rank": 1,
+    "name": "heygen-com/hyperframes",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "102,517",
+    "forks": "9,722",
+    "link": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "rank": 2,
+    "name": "mksglu/context-mode",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "39,836",
+    "forks": "2,825",
+    "link": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "rank": 3,
+    "name": "abhinavxd/libredesk",
+    "description": "",
+    "language": "Go",
+    "stars": "4,564",
+    "forks": "598",
+    "link": "https://github.com/abhinavxd/libredesk"
+  },
+  {
+    "rank": 4,
+    "name": "horizon-rust/horizon",
+    "description": "",
+    "language": "Rust",
+    "stars": "12,231",
+    "forks": "2,412",
+    "link": "https://github.com/horizon-rust/horizon"
+  },
+  {
+    "rank": 5,
+    "name": "openai/skills",
+    "description": "",
+    "language": "Python",
+    "stars": "29,624",
+    "forks": "2,119",
+    "link": "https://github.com/openai/skills"
+  },
+  {
+    "rank": 6,
+    "name": "Alishahryar1/free-claude-code",
+    "description": "",
+    "language": "Python",
+    "stars": "79,597",
+    "forks": "12,347",
+    "link": "https://github.com/Alishahryar1/free-claude-code"
+  },
+  {
+    "rank": 7,
+    "name": "twobirdsfly/Hentai-Park",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "13,846",
+    "forks": "1,775",
+    "link": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  {
+    "rank": 8,
+    "name": "AlexsJones/llmfit",
+    "description": "",
+    "language": "Rust",
+    "stars": "40,506",
+    "forks": "2,828",
+    "link": "https://github.com/AlexsJones/llmfit"
+  },
+  {
+    "rank": 9,
+    "name": "KeygraphHQ/shannon",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "53,752",
+    "forks": "6,522",
+    "link": "https://github.com/KeygraphHQ/shannon"
+  },
+  {
+    "rank": 10,
+    "name": "NousResearch/hermes-agent",
+    "description": "",
+    "language": "Python",
+    "stars": "271,965",
+    "forks": "62,518",
+    "link": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "rank": 11,
+    "name": "qbittorrent/qBittorrent",
+    "description": "",
+    "language": "C++",
+    "stars": "42,466",
+    "forks": "5,081",
+    "link": "https://github.com/qbittorrent/qBittorrent"
+  },
+  {
+    "rank": 12,
+    "name": "openai/openai-cookbook",
+    "description": "",
+    "language": "Jupyter Notebook",
+    "stars": "77,917",
+    "forks": "13,145",
+    "link": "https://github.com/openai/openai-cookbook"
+  },
+  {
+    "rank": 13,
+    "name": "Genymobile/scrcpy",
+    "description": "",
+    "language": "C",
+    "stars": "157,436",
+    "forks": "14,418",
+    "link": "https://github.com/Genymobile/scrcpy"
+  }
+]
