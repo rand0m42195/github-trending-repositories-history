@@ -1,0 +1,101 @@
+[
+  {
+    "rank": 1,
+    "name": "BitterSecurity/Decepticon",
+    "description": "",
+    "language": "Python",
+    "stars": "17,051",
+    "forks": "3,019",
+    "link": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "rank": 2,
+    "name": "heygen-com/hyperframes",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "107,688",
+    "forks": "10,150",
+    "link": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "rank": 3,
+    "name": "NousResearch/hermes-agent",
+    "description": "",
+    "language": "Python",
+    "stars": "273,328",
+    "forks": "62,639",
+    "link": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "rank": 4,
+    "name": "horizon-rust/horizon",
+    "description": "",
+    "language": "Rust",
+    "stars": "14,406",
+    "forks": "2,580",
+    "link": "https://github.com/horizon-rust/horizon"
+  },
+  {
+    "rank": 5,
+    "name": "twobirdsfly/Hentai-Park",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "18,171",
+    "forks": "2,138",
+    "link": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  {
+    "rank": 6,
+    "name": "obra/superpowers",
+    "description": "",
+    "language": "Shell",
+    "stars": "338,875",
+    "forks": "30,235",
+    "link": "https://github.com/obra/superpowers"
+  },
+  {
+    "rank": 7,
+    "name": "mksglu/context-mode",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "41,525",
+    "forks": "2,762",
+    "link": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "rank": 8,
+    "name": "shiyu-coder/Kronos",
+    "description": "",
+    "language": "Python",
+    "stars": "49,617",
+    "forks": "8,303",
+    "link": "https://github.com/shiyu-coder/Kronos"
+  },
+  {
+    "rank": 9,
+    "name": "mattpocock/skills",
+    "description": "",
+    "language": "Shell",
+    "stars": "348,879",
+    "forks": "29,637",
+    "link": "https://github.com/mattpocock/skills"
+  },
+  {
+    "rank": 10,
+    "name": "danieldaeschle/rusty-teams",
+    "description": "",
+    "language": "Rust",
+    "stars": "2,182",
+    "forks": "253",
+    "link": "https://github.com/danieldaeschle/rusty-teams"
+  },
+  {
+    "rank": 11,
+    "name": "openai/plugins",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "9,441",
+    "forks": "1,218",
+    "link": "https://github.com/openai/plugins"
+  }
+]
