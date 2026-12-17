@@ -1,0 +1,110 @@
+[
+  {
+    "rank": 1,
+    "name": "openai/plugins",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "10,266",
+    "forks": "1,263",
+    "link": "https://github.com/openai/plugins"
+  },
+  {
+    "rank": 2,
+    "name": "danieldaeschle/rusty-teams",
+    "description": "",
+    "language": "Rust",
+    "stars": "2,673",
+    "forks": "286",
+    "link": "https://github.com/danieldaeschle/rusty-teams"
+  },
+  {
+    "rank": 3,
+    "name": "heygen-com/hyperframes",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "108,792",
+    "forks": "10,144",
+    "link": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "rank": 4,
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "",
+    "language": "HTML",
+    "stars": "71,489",
+    "forks": "7,034",
+    "link": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "rank": 5,
+    "name": "mattpocock/skills",
+    "description": "",
+    "language": "Shell",
+    "stars": "349,791",
+    "forks": "29,665",
+    "link": "https://github.com/mattpocock/skills"
+  },
+  {
+    "rank": 6,
+    "name": "BitterSecurity/Decepticon",
+    "description": "",
+    "language": "Python",
+    "stars": "18,123",
+    "forks": "3,110",
+    "link": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "rank": 7,
+    "name": "Zaneris/passenger",
+    "description": "",
+    "language": "C#",
+    "stars": "1,933",
+    "forks": "141",
+    "link": "https://github.com/Zaneris/passenger"
+  },
+  {
+    "rank": 8,
+    "name": "horizon-rust/horizon",
+    "description": "",
+    "language": "Rust",
+    "stars": "14,892",
+    "forks": "2,516",
+    "link": "https://github.com/horizon-rust/horizon"
+  },
+  {
+    "rank": 9,
+    "name": "jamwithai/production-agentic-rag-course",
+    "description": "",
+    "language": "Python",
+    "stars": "10,972",
+    "forks": "2,357",
+    "link": "https://github.com/jamwithai/production-agentic-rag-course"
+  },
+  {
+    "rank": 10,
+    "name": "vllm-project/vllm-ascend",
+    "description": "",
+    "language": "Python",
+    "stars": "3,392",
+    "forks": "3,053",
+    "link": "https://github.com/vllm-project/vllm-ascend"
+  },
+  {
+    "rank": 11,
+    "name": "aquasecurity/trivy",
+    "description": "",
+    "language": "Go",
+    "stars": "40,543",
+    "forks": "1,068",
+    "link": "https://github.com/aquasecurity/trivy"
+  },
+  {
+    "rank": 12,
+    "name": "gofiber/fiber",
+    "description": "",
+    "language": "Go",
+    "stars": "40,737",
+    "forks": "2,237",
+    "link": "https://github.com/gofiber/fiber"
+  }
+]
