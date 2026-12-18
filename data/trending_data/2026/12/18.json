@@ -1,0 +1,101 @@
+[
+  {
+    "rank": 1,
+    "name": "openai/plugins",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "11,348",
+    "forks": "1,344",
+    "link": "https://github.com/openai/plugins"
+  },
+  {
+    "rank": 2,
+    "name": "mattpocock/skills",
+    "description": "",
+    "language": "Shell",
+    "stars": "350,975",
+    "forks": "29,754",
+    "link": "https://github.com/mattpocock/skills"
+  },
+  {
+    "rank": 3,
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "",
+    "language": "HTML",
+    "stars": "72,620",
+    "forks": "7,106",
+    "link": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "rank": 4,
+    "name": "google-gemini/gemini-skills",
+    "description": "",
+    "language": "Python",
+    "stars": "6,038",
+    "forks": "645",
+    "link": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "rank": 5,
+    "name": "danieldaeschle/rusty-teams",
+    "description": "",
+    "language": "Rust",
+    "stars": "3,084",
+    "forks": "328",
+    "link": "https://github.com/danieldaeschle/rusty-teams"
+  },
+  {
+    "rank": 6,
+    "name": "gofiber/fiber",
+    "description": "",
+    "language": "Go",
+    "stars": "40,996",
+    "forks": "2,251",
+    "link": "https://github.com/gofiber/fiber"
+  },
+  {
+    "rank": 7,
+    "name": "commaai/openpilot",
+    "description": "",
+    "language": "Python",
+    "stars": "65,390",
+    "forks": "11,585",
+    "link": "https://github.com/commaai/openpilot"
+  },
+  {
+    "rank": 8,
+    "name": "aquasecurity/trivy",
+    "description": "",
+    "language": "Go",
+    "stars": "40,837",
+    "forks": "1,082",
+    "link": "https://github.com/aquasecurity/trivy"
+  },
+  {
+    "rank": 9,
+    "name": "Zaneris/passenger",
+    "description": "",
+    "language": "C#",
+    "stars": "2,175",
+    "forks": "152",
+    "link": "https://github.com/Zaneris/passenger"
+  },
+  {
+    "rank": 10,
+    "name": "BitterSecurity/Decepticon",
+    "description": "",
+    "language": "Python",
+    "stars": "19,269",
+    "forks": "3,258",
+    "link": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "rank": 11,
+    "name": "obra/superpowers",
+    "description": "",
+    "language": "Shell",
+    "stars": "339,851",
+    "forks": "30,260",
+    "link": "https://github.com/obra/superpowers"
+  }
+]
