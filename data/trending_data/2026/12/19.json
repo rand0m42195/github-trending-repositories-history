@@ -1,0 +1,119 @@
+[
+  {
+    "rank": 1,
+    "name": "mattpocock/skills",
+    "description": "",
+    "language": "Shell",
+    "stars": "352,118",
+    "forks": "29,851",
+    "link": "https://github.com/mattpocock/skills"
+  },
+  {
+    "rank": 2,
+    "name": "Leonxlnx/cinetic",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "4,121",
+    "forks": "284",
+    "link": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "rank": 3,
+    "name": "openai/plugins",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "12,031",
+    "forks": "1,409",
+    "link": "https://github.com/openai/plugins"
+  },
+  {
+    "rank": 4,
+    "name": "php/php-src",
+    "description": "",
+    "language": "C",
+    "stars": "41,994",
+    "forks": "8,564",
+    "link": "https://github.com/php/php-src"
+  },
+  {
+    "rank": 5,
+    "name": "google-gemini/gemini-skills",
+    "description": "",
+    "language": "Python",
+    "stars": "6,610",
+    "forks": "679",
+    "link": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "rank": 6,
+    "name": "commaai/openpilot",
+    "description": "",
+    "language": "Python",
+    "stars": "65,861",
+    "forks": "11,619",
+    "link": "https://github.com/commaai/openpilot"
+  },
+  {
+    "rank": 7,
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "",
+    "language": "HTML",
+    "stars": "73,646",
+    "forks": "7,147",
+    "link": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "rank": 8,
+    "name": "obra/superpowers",
+    "description": "",
+    "language": "Shell",
+    "stars": "340,482",
+    "forks": "30,301",
+    "link": "https://github.com/obra/superpowers"
+  },
+  {
+    "rank": 9,
+    "name": "unitycatalog/unitycatalog",
+    "description": "",
+    "language": "Java",
+    "stars": "4,057",
+    "forks": "759",
+    "link": "https://github.com/unitycatalog/unitycatalog"
+  },
+  {
+    "rank": 10,
+    "name": "fastrepl/anarlog",
+    "description": "",
+    "language": "Rust",
+    "stars": "10,605",
+    "forks": "888",
+    "link": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "rank": 11,
+    "name": "aquasecurity/trivy",
+    "description": "",
+    "language": "Go",
+    "stars": "41,121",
+    "forks": "1,092",
+    "link": "https://github.com/aquasecurity/trivy"
+  },
+  {
+    "rank": 12,
+    "name": "vllm-project/vllm-ascend",
+    "description": "",
+    "language": "Python",
+    "stars": "3,519",
+    "forks": "3,080",
+    "link": "https://github.com/vllm-project/vllm-ascend"
+  },
+  {
+    "rank": 13,
+    "name": "NVIDIA/physicsnemo",
+    "description": "",
+    "language": "Python",
+    "stars": "3,845",
+    "forks": "894",
+    "link": "https://github.com/NVIDIA/physicsnemo"
+  }
+]
