@@ -1,0 +1,128 @@
+[
+  {
+    "rank": 1,
+    "name": "google/GNM",
+    "description": "",
+    "language": "Python",
+    "stars": "3,019",
+    "forks": "289",
+    "link": "https://github.com/google/GNM"
+  },
+  {
+    "rank": 2,
+    "name": "Leonxlnx/cinetic",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "5,391",
+    "forks": "345",
+    "link": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "rank": 3,
+    "name": "sickn33/agentic-awesome-skills",
+    "description": "",
+    "language": "Python",
+    "stars": "52,197",
+    "forks": "7,598",
+    "link": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "rank": 4,
+    "name": "HiveForensics-AI/knolo-core",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "481",
+    "forks": "275",
+    "link": "https://github.com/HiveForensics-AI/knolo-core"
+  },
+  {
+    "rank": 5,
+    "name": "mattpocock/skills",
+    "description": "",
+    "language": "Shell",
+    "stars": "353,111",
+    "forks": "29,931",
+    "link": "https://github.com/mattpocock/skills"
+  },
+  {
+    "rank": 6,
+    "name": "commaai/openpilot",
+    "description": "",
+    "language": "Python",
+    "stars": "66,220",
+    "forks": "11,641",
+    "link": "https://github.com/commaai/openpilot"
+  },
+  {
+    "rank": 7,
+    "name": "fastrepl/anarlog",
+    "description": "",
+    "language": "Rust",
+    "stars": "11,128",
+    "forks": "907",
+    "link": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "rank": 8,
+    "name": "NVIDIA/physicsnemo",
+    "description": "",
+    "language": "Python",
+    "stars": "4,147",
+    "forks": "908",
+    "link": "https://github.com/NVIDIA/physicsnemo"
+  },
+  {
+    "rank": 9,
+    "name": "antirez/ds4",
+    "description": "",
+    "language": "C",
+    "stars": "24,879",
+    "forks": "2,447",
+    "link": "https://github.com/antirez/ds4"
+  },
+  {
+    "rank": 10,
+    "name": "0x4m4/hexstrike-ai",
+    "description": "",
+    "language": "Python",
+    "stars": "15,789",
+    "forks": "3,274",
+    "link": "https://github.com/0x4m4/hexstrike-ai"
+  },
+  {
+    "rank": 11,
+    "name": "seemoo-lab/openhaystack",
+    "description": "",
+    "language": "Swift",
+    "stars": "14,984",
+    "forks": "753",
+    "link": "https://github.com/seemoo-lab/openhaystack"
+  },
+  {
+    "rank": 12,
+    "name": "immich-app/immich",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "122,357",
+    "forks": "7,959",
+    "link": "https://github.com/immich-app/immich"
+  },
+  {
+    "rank": 13,
+    "name": "google-gemini/gemini-skills",
+    "description": "",
+    "language": "Python",
+    "stars": "7,134",
+    "forks": "719",
+    "link": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "rank": 14,
+    "name": "HKUDS/Vibe-Trading",
+    "description": "",
+    "language": "Python",
+    "stars": "40,748",
+    "forks": "6,574",
+    "link": "https://github.com/HKUDS/Vibe-Trading"
+  }
+]
