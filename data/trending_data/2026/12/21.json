@@ -1,0 +1,119 @@
+[
+  {
+    "rank": 1,
+    "name": "google/GNM",
+    "description": "",
+    "language": "Python",
+    "stars": "4,447",
+    "forks": "397",
+    "link": "https://github.com/google/GNM"
+  },
+  {
+    "rank": 2,
+    "name": "HiveForensics-AI/knolo-core",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "878",
+    "forks": "332",
+    "link": "https://github.com/HiveForensics-AI/knolo-core"
+  },
+  {
+    "rank": 3,
+    "name": "Leonxlnx/cinetic",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "7,080",
+    "forks": "463",
+    "link": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "rank": 4,
+    "name": "ag-ui-protocol/ag-ui",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "23,409",
+    "forks": "2,068",
+    "link": "https://github.com/ag-ui-protocol/ag-ui"
+  },
+  {
+    "rank": 5,
+    "name": "1jehuang/jcode",
+    "description": "",
+    "language": "Rust",
+    "stars": "23,115",
+    "forks": "2,731",
+    "link": "https://github.com/1jehuang/jcode"
+  },
+  {
+    "rank": 6,
+    "name": "antirez/ds4",
+    "description": "",
+    "language": "C",
+    "stars": "25,082",
+    "forks": "2,460",
+    "link": "https://github.com/antirez/ds4"
+  },
+  {
+    "rank": 7,
+    "name": "sickn33/agentic-awesome-skills",
+    "description": "",
+    "language": "Python",
+    "stars": "52,870",
+    "forks": "7,650",
+    "link": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "rank": 8,
+    "name": "google-research/harness2",
+    "description": "",
+    "language": "Python",
+    "stars": "31,026",
+    "forks": "3,082",
+    "link": "https://github.com/google-research/harness2"
+  },
+  {
+    "rank": 9,
+    "name": "SnailSploit/Claude-Red",
+    "description": "",
+    "language": "Python",
+    "stars": "13,029",
+    "forks": "1,846",
+    "link": "https://github.com/SnailSploit/Claude-Red"
+  },
+  {
+    "rank": 10,
+    "name": "fastrepl/anarlog",
+    "description": "",
+    "language": "Rust",
+    "stars": "11,865",
+    "forks": "942",
+    "link": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "rank": 11,
+    "name": "immich-app/immich",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "123,042",
+    "forks": "7,983",
+    "link": "https://github.com/immich-app/immich"
+  },
+  {
+    "rank": 12,
+    "name": "openhackai/OpenHack",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "3,062",
+    "forks": "553",
+    "link": "https://github.com/openhackai/OpenHack"
+  },
+  {
+    "rank": 13,
+    "name": "debpalash/VoiceStudio",
+    "description": "",
+    "language": "Python",
+    "stars": "131,654",
+    "forks": "14,822",
+    "link": "https://github.com/debpalash/VoiceStudio"
+  }
+]
