@@ -1,0 +1,146 @@
+[
+  {
+    "rank": 1,
+    "name": "sickn33/agentic-awesome-skills",
+    "description": "",
+    "language": "Python",
+    "stars": "53,593",
+    "forks": "7,718",
+    "link": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "rank": 2,
+    "name": "Leonxlnx/cinetic",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "9,214",
+    "forks": "589",
+    "link": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "rank": 3,
+    "name": "google/GNM",
+    "description": "",
+    "language": "Python",
+    "stars": "7,028",
+    "forks": "618",
+    "link": "https://github.com/google/GNM"
+  },
+  {
+    "rank": 4,
+    "name": "openhackai/OpenHack",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "4,252",
+    "forks": "690",
+    "link": "https://github.com/openhackai/OpenHack"
+  },
+  {
+    "rank": 5,
+    "name": "debpalash/VoiceStudio",
+    "description": "",
+    "language": "Python",
+    "stars": "133,420",
+    "forks": "14,990",
+    "link": "https://github.com/debpalash/VoiceStudio"
+  },
+  {
+    "rank": 6,
+    "name": "fastrepl/anarlog",
+    "description": "",
+    "language": "Rust",
+    "stars": "12,690",
+    "forks": "979",
+    "link": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "rank": 7,
+    "name": "HKUDS/Vibe-Trading",
+    "description": "",
+    "language": "Python",
+    "stars": "41,846",
+    "forks": "6,710",
+    "link": "https://github.com/HKUDS/Vibe-Trading"
+  },
+  {
+    "rank": 8,
+    "name": "NVIDIA/garak",
+    "description": "",
+    "language": "Python",
+    "stars": "12,029",
+    "forks": "1,839",
+    "link": "https://github.com/NVIDIA/garak"
+  },
+  {
+    "rank": 9,
+    "name": "scenario-labs/skills",
+    "description": "",
+    "language": "Python",
+    "stars": "5,786",
+    "forks": "546",
+    "link": "https://github.com/scenario-labs/skills"
+  },
+  {
+    "rank": 10,
+    "name": "affaan-m/ECC",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "326,399",
+    "forks": "47,664",
+    "link": "https://github.com/affaan-m/ECC"
+  },
+  {
+    "rank": 11,
+    "name": "1jehuang/jcode",
+    "description": "",
+    "language": "Rust",
+    "stars": "23,490",
+    "forks": "2,763",
+    "link": "https://github.com/1jehuang/jcode"
+  },
+  {
+    "rank": 12,
+    "name": "HuskerMinion/techo5",
+    "description": "",
+    "language": "Go",
+    "stars": "1,794",
+    "forks": "229",
+    "link": "https://github.com/HuskerMinion/techo5"
+  },
+  {
+    "rank": 13,
+    "name": "HiveForensics-AI/knolo-core",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "1,241",
+    "forks": "371",
+    "link": "https://github.com/HiveForensics-AI/knolo-core"
+  },
+  {
+    "rank": 14,
+    "name": "deepseek-ai/3FS",
+    "description": "",
+    "language": "C++",
+    "stars": "11,720",
+    "forks": "1,269",
+    "link": "https://github.com/deepseek-ai/3FS"
+  },
+  {
+    "rank": 15,
+    "name": "ZhuLinsen/daily_stock_analysis",
+    "description": "",
+    "language": "Python",
+    "stars": "78,267",
+    "forks": "60,284",
+    "link": "https://github.com/ZhuLinsen/daily_stock_analysis"
+  },
+  {
+    "rank": 16,
+    "name": "MengTo/Skills",
+    "description": "",
+    "language": "HTML",
+    "stars": "12,593",
+    "forks": "1,360",
+    "link": "https://github.com/MengTo/Skills"
+  }
+]
