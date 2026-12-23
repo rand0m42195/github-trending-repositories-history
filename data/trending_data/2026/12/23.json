@@ -1,0 +1,191 @@
+[
+  {
+    "rank": 1,
+    "name": "NVIDIA/NOCA",
+    "description": "",
+    "language": "Python",
+    "stars": "9,142",
+    "forks": "798",
+    "link": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+    "rank": 2,
+    "name": "google/GNM",
+    "description": "",
+    "language": "Python",
+    "stars": "8,350",
+    "forks": "753",
+    "link": "https://github.com/google/GNM"
+  },
+  {
+    "rank": 3,
+    "name": "deepseek-ai/3FS",
+    "description": "",
+    "language": "C++",
+    "stars": "12,216",
+    "forks": "1,293",
+    "link": "https://github.com/deepseek-ai/3FS"
+  },
+  {
+    "rank": 4,
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "",
+    "language": "Python",
+    "stars": "8,084",
+    "forks": "804",
+    "link": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "rank": 5,
+    "name": "google/skills",
+    "description": "",
+    "language": "Python",
+    "stars": "26,786",
+    "forks": "2,233",
+    "link": "https://github.com/google/skills"
+  },
+  {
+    "rank": 6,
+    "name": "sickn33/agentic-awesome-skills",
+    "description": "",
+    "language": "Python",
+    "stars": "54,263",
+    "forks": "7,778",
+    "link": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "rank": 7,
+    "name": "HKUDS/Vibe-Trading",
+    "description": "",
+    "language": "Python",
+    "stars": "42,534",
+    "forks": "6,760",
+    "link": "https://github.com/HKUDS/Vibe-Trading"
+  },
+  {
+    "rank": 8,
+    "name": "NVIDIA/garak",
+    "description": "",
+    "language": "Python",
+    "stars": "12,591",
+    "forks": "1,879",
+    "link": "https://github.com/NVIDIA/garak"
+  },
+  {
+    "rank": 9,
+    "name": "google-research/harness2",
+    "description": "",
+    "language": "Python",
+    "stars": "32,553",
+    "forks": "3,213",
+    "link": "https://github.com/google-research/harness2"
+  },
+  {
+    "rank": 10,
+    "name": "alibaba/open-code-review",
+    "description": "",
+    "language": "Go",
+    "stars": "60,069",
+    "forks": "4,656",
+    "link": "https://github.com/alibaba/open-code-review"
+  },
+  {
+    "rank": 11,
+    "name": "openhackai/OpenHack",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "5,109",
+    "forks": "792",
+    "link": "https://github.com/openhackai/OpenHack"
+  },
+  {
+    "rank": 12,
+    "name": "MengTo/Skills",
+    "description": "",
+    "language": "HTML",
+    "stars": "13,233",
+    "forks": "1,397",
+    "link": "https://github.com/MengTo/Skills"
+  },
+  {
+    "rank": 13,
+    "name": "1jehuang/jcode",
+    "description": "",
+    "language": "Rust",
+    "stars": "23,776",
+    "forks": "2,780",
+    "link": "https://github.com/1jehuang/jcode"
+  },
+  {
+    "rank": 14,
+    "name": "twbs/bootstrap",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "175,443",
+    "forks": "78,584",
+    "link": "https://github.com/twbs/bootstrap"
+  },
+  {
+    "rank": 15,
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "",
+    "language": "Python",
+    "stars": "167,503",
+    "forks": "17,516",
+    "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "rank": 16,
+    "name": "fastrepl/anarlog",
+    "description": "",
+    "language": "Rust",
+    "stars": "13,336",
+    "forks": "1,010",
+    "link": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "rank": 17,
+    "name": "earendil-works/pi",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "128,616",
+    "forks": "16,721",
+    "link": "https://github.com/earendil-works/pi"
+  },
+  {
+    "rank": 18,
+    "name": "Jakubantalik/transitions.dev",
+    "description": "",
+    "language": "HTML",
+    "stars": "7,541",
+    "forks": "358",
+    "link": "https://github.com/Jakubantalik/transitions.dev"
+  },
+  {
+    "rank": 19,
+    "name": "vitejs/vite",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "84,836",
+    "forks": "9,340",
+    "link": "https://github.com/vitejs/vite"
+  },
+  {
+    "rank": 20,
+    "name": "Leonxlnx/cinetic",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "10,614",
+    "forks": "656",
+    "link": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "rank": 21,
+    "name": "hacksider/Deep-Live-Cam",
+    "description": "",
+    "language": "Python",
+    "stars": "100,801",
+    "forks": "14,749",
+    "link": "https://github.com/hacksider/Deep-Live-Cam"
+  }
+]
