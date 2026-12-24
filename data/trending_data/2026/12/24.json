@@ -1,0 +1,209 @@
+[
+  {
+    "rank": 1,
+    "name": "mlflow/mlflow",
+    "description": "",
+    "language": "Python",
+    "stars": "29,607",
+    "forks": "6,805",
+    "link": "https://github.com/mlflow/mlflow"
+  },
+  {
+    "rank": 2,
+    "name": "pydantic/pydantic",
+    "description": "",
+    "language": "Python",
+    "stars": "30,223",
+    "forks": "3,408",
+    "link": "https://github.com/pydantic/pydantic"
+  },
+  {
+    "rank": 3,
+    "name": "apache/kafka",
+    "description": "",
+    "language": "Java",
+    "stars": "34,470",
+    "forks": "15,793",
+    "link": "https://github.com/apache/kafka"
+  },
+  {
+    "rank": 4,
+    "name": "solidjs/solid",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "37,216",
+    "forks": "1,264",
+    "link": "https://github.com/solidjs/solid"
+  },
+  {
+    "rank": 5,
+    "name": "sveltejs/svelte",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "90,252",
+    "forks": "5,461",
+    "link": "https://github.com/sveltejs/svelte"
+  },
+  {
+    "rank": 6,
+    "name": "golang/go",
+    "description": "",
+    "language": "Go",
+    "stars": "138,424",
+    "forks": "19,612",
+    "link": "https://github.com/golang/go"
+  },
+  {
+    "rank": 7,
+    "name": "dmlc/xgboost",
+    "description": "",
+    "language": "C++",
+    "stars": "29,186",
+    "forks": "9,049",
+    "link": "https://github.com/dmlc/xgboost"
+  },
+  {
+    "rank": 8,
+    "name": "vllm-project/vllm",
+    "description": "",
+    "language": "Python",
+    "stars": "99,449",
+    "forks": "26,729",
+    "link": "https://github.com/vllm-project/vllm"
+  },
+  {
+    "rank": 9,
+    "name": "n8n-io/n8n",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "215,191",
+    "forks": "61,971",
+    "link": "https://github.com/n8n-io/n8n"
+  },
+  {
+    "rank": 10,
+    "name": "electron/electron",
+    "description": "",
+    "language": "C++",
+    "stars": "124,545",
+    "forks": "18,021",
+    "link": "https://github.com/electron/electron"
+  },
+  {
+    "rank": 11,
+    "name": "eslint/eslint",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "27,786",
+    "forks": "5,241",
+    "link": "https://github.com/eslint/eslint"
+  },
+  {
+    "rank": 12,
+    "name": "ruvnet/RuView",
+    "description": "",
+    "language": "Rust",
+    "stars": "110,131",
+    "forks": "14,186",
+    "link": "https://github.com/ruvnet/RuView"
+  },
+  {
+    "rank": 13,
+    "name": "gohugoio/hugo",
+    "description": "",
+    "language": "Go",
+    "stars": "90,922",
+    "forks": "8,494",
+    "link": "https://github.com/gohugoio/hugo"
+  },
+  {
+    "rank": 14,
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "",
+    "language": "Python",
+    "stars": "168,715",
+    "forks": "17,619",
+    "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "rank": 15,
+    "name": "mongodb/mongo",
+    "description": "",
+    "language": "C++",
+    "stars": "28,799",
+    "forks": "5,881",
+    "link": "https://github.com/mongodb/mongo"
+  },
+  {
+    "rank": 16,
+    "name": "keycloak/keycloak",
+    "description": "",
+    "language": "Java",
+    "stars": "38,627",
+    "forks": "9,420",
+    "link": "https://github.com/keycloak/keycloak"
+  },
+  {
+    "rank": 17,
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "",
+    "language": "Python",
+    "stars": "8,791",
+    "forks": "870",
+    "link": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "rank": 18,
+    "name": "NVIDIA/NOCA",
+    "description": "",
+    "language": "Python",
+    "stars": "11,311",
+    "forks": "935",
+    "link": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+    "rank": 19,
+    "name": "earendil-works/pi",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "129,042",
+    "forks": "16,772",
+    "link": "https://github.com/earendil-works/pi"
+  },
+  {
+    "rank": 20,
+    "name": "appwrite/appwrite",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "59,257",
+    "forks": "5,941",
+    "link": "https://github.com/appwrite/appwrite"
+  },
+  {
+    "rank": 21,
+    "name": "alibaba/open-code-review",
+    "description": "",
+    "language": "Go",
+    "stars": "60,454",
+    "forks": "4,682",
+    "link": "https://github.com/alibaba/open-code-review"
+  },
+  {
+    "rank": 22,
+    "name": "mrdoob/three.js",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "122,354",
+    "forks": "37,474",
+    "link": "https://github.com/mrdoob/three.js"
+  },
+  {
+    "rank": 23,
+    "name": "evanw/esbuild",
+    "description": "",
+    "language": "Go",
+    "stars": "40,338",
+    "forks": "1,448",
+    "link": "https://github.com/evanw/esbuild"
+  }
+]
