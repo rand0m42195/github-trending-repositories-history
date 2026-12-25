@@ -1,0 +1,164 @@
+[
+  {
+    "rank": 1,
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "",
+    "language": "Python",
+    "stars": "170,299",
+    "forks": "17,744",
+    "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "rank": 2,
+    "name": "google-gemini/demolab",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "9,514",
+    "forks": "597",
+    "link": "https://github.com/google-gemini/demolab"
+  },
+  {
+    "rank": 3,
+    "name": "google/skills",
+    "description": "",
+    "language": "Python",
+    "stars": "27,502",
+    "forks": "2,275",
+    "link": "https://github.com/google/skills"
+  },
+  {
+    "rank": 4,
+    "name": "NVIDIA/NOCA",
+    "description": "",
+    "language": "Python",
+    "stars": "12,418",
+    "forks": "1,055",
+    "link": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+    "rank": 5,
+    "name": "earendil-works/pi",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "129,464",
+    "forks": "16,819",
+    "link": "https://github.com/earendil-works/pi"
+  },
+  {
+    "rank": 6,
+    "name": "stablyai/orca",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "211,287",
+    "forks": "13,712",
+    "link": "https://github.com/stablyai/orca"
+  },
+  {
+    "rank": 7,
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "",
+    "language": "Python",
+    "stars": "10,231",
+    "forks": "955",
+    "link": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "rank": 8,
+    "name": "f/prompts.chat",
+    "description": "",
+    "language": "MDX",
+    "stars": "181,225",
+    "forks": "22,934",
+    "link": "https://github.com/f/prompts.chat"
+  },
+  {
+    "rank": 9,
+    "name": "hacksider/Deep-Live-Cam",
+    "description": "",
+    "language": "Python",
+    "stars": "102,022",
+    "forks": "14,852",
+    "link": "https://github.com/hacksider/Deep-Live-Cam"
+  },
+  {
+    "rank": 10,
+    "name": "alibaba/open-code-review",
+    "description": "",
+    "language": "Go",
+    "stars": "60,905",
+    "forks": "4,708",
+    "link": "https://github.com/alibaba/open-code-review"
+  },
+  {
+    "rank": 11,
+    "name": "BerriAI/litellm",
+    "description": "",
+    "language": "Python",
+    "stars": "65,813",
+    "forks": "14,385",
+    "link": "https://github.com/BerriAI/litellm"
+  },
+  {
+    "rank": 12,
+    "name": "fastrepl/anarlog",
+    "description": "",
+    "language": "Rust",
+    "stars": "14,240",
+    "forks": "1,053",
+    "link": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "rank": 13,
+    "name": "anthropics/skills",
+    "description": "",
+    "language": "Python",
+    "stars": "211,952",
+    "forks": "24,705",
+    "link": "https://github.com/anthropics/skills"
+  },
+  {
+    "rank": 14,
+    "name": "pingdotgg/t3code",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "111,151",
+    "forks": "18,374",
+    "link": "https://github.com/pingdotgg/t3code"
+  },
+  {
+    "rank": 15,
+    "name": "anthropics/sandbox-runtime",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "8,428",
+    "forks": "760",
+    "link": "https://github.com/anthropics/sandbox-runtime"
+  },
+  {
+    "rank": 16,
+    "name": "pydantic/monty",
+    "description": "",
+    "language": "Rust",
+    "stars": "9,901",
+    "forks": "586",
+    "link": "https://github.com/pydantic/monty"
+  },
+  {
+    "rank": 17,
+    "name": "Thysrael/Horizon",
+    "description": "",
+    "language": "Python",
+    "stars": "17,111",
+    "forks": "2,472",
+    "link": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "rank": 18,
+    "name": "x119/OpenIHU",
+    "description": "",
+    "language": "Python",
+    "stars": "250",
+    "forks": "53",
+    "link": "https://github.com/x119/OpenIHU"
+  }
+]
