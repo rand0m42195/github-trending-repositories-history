@@ -1,0 +1,137 @@
+[
+  {
+    "rank": 1,
+    "name": "Thysrael/Horizon",
+    "description": "",
+    "language": "Python",
+    "stars": "18,274",
+    "forks": "2,582",
+    "link": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "rank": 2,
+    "name": "ccch1mneyyy/dsh-Go",
+    "description": "",
+    "language": "Dart",
+    "stars": "77,938",
+    "forks": "3,242",
+    "link": "https://github.com/ccch1mneyyy/dsh-Go"
+  },
+  {
+    "rank": 3,
+    "name": "google-gemini/demolab",
+    "description": "",
+    "language": "JavaScript",
+    "stars": "10,257",
+    "forks": "639",
+    "link": "https://github.com/google-gemini/demolab"
+  },
+  {
+    "rank": 4,
+    "name": "alibaba/open-code-review",
+    "description": "",
+    "language": "Go",
+    "stars": "61,313",
+    "forks": "4,741",
+    "link": "https://github.com/alibaba/open-code-review"
+  },
+  {
+    "rank": 5,
+    "name": "mlflow/mlflow",
+    "description": "",
+    "language": "Python",
+    "stars": "30,346",
+    "forks": "6,847",
+    "link": "https://github.com/mlflow/mlflow"
+  },
+  {
+    "rank": 6,
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "",
+    "language": "Python",
+    "stars": "171,907",
+    "forks": "17,877",
+    "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "rank": 7,
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "",
+    "language": "Python",
+    "stars": "11,687",
+    "forks": "1,077",
+    "link": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "rank": 8,
+    "name": "Gamer92000/echo-dot-assist",
+    "description": "",
+    "language": "C",
+    "stars": "3,804",
+    "forks": "347",
+    "link": "https://github.com/Gamer92000/echo-dot-assist"
+  },
+  {
+    "rank": 9,
+    "name": "ccch1mneyyy/dsh-TUI",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "9,701",
+    "forks": "470",
+    "link": "https://github.com/ccch1mneyyy/dsh-TUI"
+  },
+  {
+    "rank": 10,
+    "name": "pydantic/monty",
+    "description": "",
+    "language": "Rust",
+    "stars": "10,262",
+    "forks": "605",
+    "link": "https://github.com/pydantic/monty"
+  },
+  {
+    "rank": 11,
+    "name": "armanlife/arman-vpn-client",
+    "description": "",
+    "language": "Go",
+    "stars": "2,537",
+    "forks": "160",
+    "link": "https://github.com/armanlife/arman-vpn-client"
+  },
+  {
+    "rank": 12,
+    "name": "thesysdev/openui",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "26,103",
+    "forks": "1,714",
+    "link": "https://github.com/thesysdev/openui"
+  },
+  {
+    "rank": 13,
+    "name": "BerriAI/litellm",
+    "description": "",
+    "language": "Python",
+    "stars": "66,083",
+    "forks": "14,424",
+    "link": "https://github.com/BerriAI/litellm"
+  },
+  {
+    "rank": 14,
+    "name": "0x0funky/agent-sprite-forge",
+    "description": "",
+    "language": "Python",
+    "stars": "7,474",
+    "forks": "737",
+    "link": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "rank": 15,
+    "name": "pingdotgg/t3code",
+    "description": "",
+    "language": "TypeScript",
+    "stars": "112,385",
+    "forks": "18,513",
+    "link": "https://github.com/pingdotgg/t3code"
+  }
+]
